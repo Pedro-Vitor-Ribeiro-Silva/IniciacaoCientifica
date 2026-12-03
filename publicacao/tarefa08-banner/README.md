@@ -3,13 +3,41 @@
 **Projeto de Iniciação Científica:** Arquitetura Orientada a Eventos (*Event-Driven Architecture* — EDA) em nuvem AWS
 **Autor:** Pedro Vitor Ribeiro Silva
 **Orientador:** Prof. Deivison Shindi Takatu
-**Última atualização:** 06/11/2026
+**Última atualização:** 03/12/2026
 
 > **Objetivo desta atividade:** transformar o resumo expandido da [Tarefa 07](../tarefa07-congresso.md) em uma apresentação visual (banner/pôster), clara e objetiva, para o III Congresso UniSENAI-SP. Como o evento **ainda não divulgou um modelo oficial de banner**, esta é uma **versão preliminar** feita sobre um modelo provisório, a ser adaptada quando saírem as orientações oficiais.
 
 ---
 
-## 1. Arquivos entregues
+## ★ Versão atual — `banner-v2` no modelo oficial do III Congresso
+
+O congresso divulgou o modelo oficial (`template_trabalho_congresso.pptx`). O **conteúdo do `banner-v1` foi mantido** (mesmos textos, figura e referências) e apenas **encaixado no template oficial**: 90 × 120 cm, cabeçalho UniSENAI | III Congresso, faixa vermelha do título, autores com numeração e rodapé vermelho com as notas de filiação.
+
+| Arquivo | Descrição |
+|---------|-----------|
+| [`banner-v2.pdf`](banner-v2.pdf) | Banner no modelo oficial, em PDF. |
+| [`banner-v2.pptx`](banner-v2.pptx) | Arquivo editável (PowerPoint), montado sobre o template oficial. |
+| [`banner-v2-preview.png`](banner-v2-preview.png) | Pré-visualização. |
+
+**Como o conteúdo do v1 foi distribuído nas seções do modelo oficial**
+
+| Seção do template | Conteúdo do v1 |
+|-------------------|----------------|
+| Introdução | Problema de pesquisa |
+| Fundamentação teórica | Introdução e contexto |
+| Metodologia | Metodologia (4 etapas) + Figura 1 (arquitetura proposta) |
+| Objetivos | Objetivo geral e específicos |
+| Discussão e resultados | Resultados parciais + Considerações preliminares |
+| Referências | As 6 referências essenciais |
+| Agradecimentos | Caixa adicionada no mesmo estilo (o template não tem essa seção) |
+
+Ajustes de encaixe: texto do corpo em 40 pt (o template usa 44 pt, que não cabia); o template tem 3 espaços para figura e o banner usa 1, então os outros 2 foram removidos; a instituição e a indicação de orientador/coorientador passaram para as notas de rodapé, como pede o modelo. Palavras-chave e o link do repositório do v1 não têm lugar no modelo e ficaram de fora.
+
+> As seções abaixo documentam a **versão preliminar (v1)**, mantida para histórico.
+
+---
+
+## 1. Arquivos entregues (v1)
 
 | Arquivo | Descrição |
 |---------|-----------|
